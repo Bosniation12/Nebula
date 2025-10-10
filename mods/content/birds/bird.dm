@@ -8,12 +8,6 @@
 /obj/item/holder/bird
 	w_class = MOB_SIZE_SMALL
 
-/obj/item/holder/bird/attack_self(mob/user)
-	var/mob/living/bird = locate() in contents
-	if(istype(bird?.ai) && bird.ai.process_holder_interaction(user))
-		return TRUE
-	return ..()
-
 /obj/item/holder/bird/afterattack(atom/target, mob/user, proximity)
 	if(proximity)
 		return ..()
