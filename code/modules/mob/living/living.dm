@@ -1997,3 +1997,6 @@ default behaviour is:
 
 /mob/living/is_cloaked()
 	return has_mob_modifier(/decl/mob_modifier/cloaked)
+
+/mob/living/proc/is_playing_dead()
+	return stat || current_posture?.prone || (status_flags & FAKEDEATH)
