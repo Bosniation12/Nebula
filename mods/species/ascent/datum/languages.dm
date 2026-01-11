@@ -7,7 +7,7 @@
 	colour = "alien"
 	syllables = list("-","=","+","_","|","/")
 	space_chance = 0
-	key = "|"
+	language_key = "avocal"
 	flags = LANG_FLAG_RESTRICTED
 	shorthand = "KV"
 	machine_understands = FALSE
@@ -41,11 +41,12 @@
 	message = replacetext(message, "&#39", "'")
 	return message
 
-/decl/language/mantid/broadcast(var/mob/living/speaker,var/message,var/speaker_mask)
-	. = ..(speaker, message, speaker.real_name)
+/decl/language/mantid/broadcast(mob/living/speaker, datum/speech/phrases, speaker_mask)
+	speaker_mask = speaker.real_name
+	. = ..()
 
 /decl/language/mantid/nonvocal
-	key = "]"
+	language_key = "ascent"
 	name = "Ascent-Glow"
 	desc = "A complex visual language of bright bioluminescent flashes, 'spoken' natively by the Kharmaani of the Ascent."
 	colour = "alien"
@@ -56,7 +57,7 @@
 	shorthand = "KNV"
 
 #define MANTID_SCRAMBLE_CACHE_LEN 20
-/decl/language/mantid/nonvocal/scramble(mob/living/speaker, input, list/known_languages)
+/decl/language/mantid/nonvocal/scramble(mob/living/speaker, input, list/known_languages, capitalize_string)
 	if(input in scramble_cache)
 		var/n = scramble_cache[input]
 		scramble_cache -= input
@@ -78,7 +79,7 @@
 	return FALSE
 
 /decl/language/mantid/worldnet
-	key = "\["
+	language_key = "worldnet"
 	name = "Worldnet"
 	desc = "The mantid aliens of the Ascent maintain an extensive self-supporting broadcast network for use in team communications."
 	colour = "alien"

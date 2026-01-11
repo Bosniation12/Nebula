@@ -7,7 +7,7 @@
 	exclaim_verb = "invokes"
 	ask_verb = "wails"
 	space_chance = 0
-	key = "💊"
+	language_key = "💊"
 	allow_repeated_syllables = FALSE
 	flags = LANG_FLAG_RESTRICTED | LANG_FLAG_FORBIDDEN
 	syllables = list(

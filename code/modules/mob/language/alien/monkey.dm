@@ -4,7 +4,7 @@
 	speech_verb = "chimpers"
 	ask_verb = "chimpers"
 	exclaim_verb = "screeches"
-	key = ""
+	language_key = "ook"
 	flags = LANG_FLAG_RESTRICTED
 	syllables = list("ook", "eek", "hiss", "gronk")
 	shorthand = "Ook"

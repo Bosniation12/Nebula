@@ -11,7 +11,7 @@
 			continue
 		var/list/lang_info = list()
 		var/decl/prefix/P = /decl/prefix/language
-		lang_info += "Key to use it: '[initial(P.default_key)][L.key]'"
+		lang_info += "Key to use it: '[initial(P.default_key)][L.language_key]'"
 		if(L.flags & LANG_FLAG_NONVERBAL)
 			lang_info += "It has a significant non-verbal component. Speech is garbled without line-of-sight."
 		if(L.flags & LANG_FLAG_SIGNLANG)

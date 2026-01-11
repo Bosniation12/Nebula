@@ -13,11 +13,20 @@
 	for(var/lang in pref.alternate_languages)
 		character.add_language(lang)
 
+/datum/category_item/player_setup_item/background/languages/proc/get_language_by_name(var/language_name)
+	var/static/list/languages_by_name
+	if(!languages_by_name)
+		languages_by_name = list()
+		for(var/decl/language/lang in decls_repository.get_decls_of_subtype_unassociated(/decl/language))
+			if(lang.name)
+				languages_by_name[lang.name] = lang
+	. = languages_by_name[language_name]
+
 /datum/category_item/player_setup_item/background/languages/load_character(datum/pref_record_reader/R)
 	pref.alternate_languages = list()
 	var/list/language_names = R.read("language")
 	for(var/lang in language_names)
-		var/decl/language/lang_decl = SSlore.get_language_by_name(lang)
+		var/decl/language/lang_decl = get_language_by_name(lang)
 		if(istype(lang_decl))
 			pref.alternate_languages |= lang_decl.type
 

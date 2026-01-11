@@ -6,7 +6,7 @@
 	ask_verb = "rattles"
 	exclaim_verb = "calls"
 	colour = "alien"
-	key = "v"
+	language_key = "crow"
 	flags = LANG_FLAG_WHITELISTED
 	space_chance = 50
 	syllables = list(
@@ -33,7 +33,7 @@
 	ask_verb = "chirrups"
 	exclaim_verb = "trills"
 	colour = "alien"
-	key = "i"
+	language_key = "avian"
 	flags = LANG_FLAG_WHITELISTED
 	space_chance = 50
 	syllables = list(
