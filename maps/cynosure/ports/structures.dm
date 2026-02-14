@@ -1,0 +1,15 @@
+/obj/structure/prop/nest
+/obj/structure/prop/transmitter
+/obj/structure/prop/lock/projectile
+/obj/structure/prop/fake_ai/dead/crashed_med_shuttle
+/obj/structure/prop/poicanister
+/obj/structure/bed/nest
+/obj/structure/door/resin
+/obj/structure/lightpost
+/obj/structure/ledge/ledge_stairs
+/obj/structure/ghost_pod/automatic/gravekeeper_drone
+/obj/structure/ghost_pod/manual/corgi
+/obj/structure/ghost_pod/manual/cursedblade
+/obj/structure/prop/blackbox/quarantined_shuttle
+/obj/structure/prop/blackbox/xenofrigate
+/obj/structure/prop/blackbox/crashed_med_shuttle

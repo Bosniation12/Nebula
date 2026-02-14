@@ -28,3 +28,7 @@
 	desc = "A secure airlock. Doesn't look like you can get through easily."
 	icon = 'icons/obj/doors/centcomm/door.dmi'
 	icon_state = "closed"
+
+/turf/unsimulated/wall/rock
+	name = "impenetrable stone"
+	// todo

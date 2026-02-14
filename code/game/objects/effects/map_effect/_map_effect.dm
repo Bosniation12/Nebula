@@ -29,3 +29,5 @@
 		if(get_dist(player, src) <= radius)
 			return TRUE
 	return FALSE
+
+/obj/abstract/map_effect/radiation_emitter

@@ -1,7 +1,7 @@
 /**Define a poster's decl and its mapper type */
 #define DEFINE_POSTER(TYPENAME, ICONSTATE, NAME, DESC)\
-/decl/poster_design/##TYPENAME{name = NAME; desc = DESC; icon_state = ICONSTATE;};\
-/obj/structure/sign/poster/##TYPENAME{poster_design = /decl/poster_design/##TYPENAME; name = NAME; icon_state = ICONSTATE;};
+/decl/poster_design/##TYPENAME{name = NAME; desc = DESC; icon_state = ICONSTATE;} \
+/obj/structure/sign/poster/##TYPENAME{poster_design = /decl/poster_design/##TYPENAME; name = NAME; icon_state = ICONSTATE;}
 
 #define DEFINE_STACK_SUBTYPES(MAT_ID, MAT_NAME, MAT_TYPE, STACK_TYPE, REINF_TYPE) \
 /obj/item/stack/material/##STACK_TYPE/mapped/##MAT_ID {                    \

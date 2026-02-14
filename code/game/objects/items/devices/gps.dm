@@ -460,3 +460,7 @@ var/global/list/all_gps_units = list()
 		"stripe-outside" = "#ffae00",
 		"stripe-inside" =  "#9e7900"
 	)
+
+/obj/item/gps/internal
+
+/obj/item/gps/internal/poi

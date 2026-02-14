@@ -1,0 +1,12 @@
+/obj/structure/loot_pile/mecha/ripley/random_sprite
+/obj/structure/loot_pile/mecha/odysseus
+/obj/structure/loot_pile/surface/drone
+/obj/structure/loot_pile/mecha/gygax/dark
+/obj/structure/loot_pile/surface/alien/end
+/obj/structure/loot_pile/surface/alien/engineering
+/obj/structure/loot_pile/surface/alien/medical
+/obj/structure/loot_pile/surface/alien/engineering
+/obj/structure/loot_pile/mecha/gygax/dark/adv
+/obj/structure/loot_pile/mecha/durand
+/obj/structure/loot_pile/surface/bones
+/obj/structure/loot_pile/surface/alien/security

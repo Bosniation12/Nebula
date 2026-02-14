@@ -1,0 +1,17 @@
+/obj/item/grenade/spawnergrenade/spider
+/obj/random/mob/spider/mutant
+/obj/random/mob/spider/nurse
+/mob/living/simple_animal/giant_spider/thermic
+/mob/living/simple_animal/giant_spider/nurse
+/mob/living/simple_animal/giant_spider/frost
+/mob/living/simple_animal/giant_spider/frost/sif
+/mob/living/simple_animal/giant_spider/carrier
+/mob/living/simple_animal/giant_spider/webslinger
+/mob/living/simple_animal/giant_spider/phorogenic
+/mob/living/simple_animal/giant_spider/tunneler
+/mob/living/simple_animal/giant_spider/electric
+/mob/living/simple_animal/giant_spider/lurker
+/obj/effect/spider/spiderling/frost
+/obj/effect/spider/eggcluster/small/frost
+/obj/effect/spider/stickyweb/dark
+/obj/effect/spider/spiderling/non_growing

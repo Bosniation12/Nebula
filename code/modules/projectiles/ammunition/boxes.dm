@@ -242,6 +242,14 @@
 	ammo_type = /obj/item/ammo_casing/rifle
 	max_ammo = 100
 
+/obj/item/ammo_magazine/clip
+	name = "clip"
+	caliber = CALIBER_PISTOL
+
+/obj/item/ammo_magazine/clip/rifle
+	name = "rifle clip"
+	caliber = CALIBER_RIFLE
+
 /obj/item/ammo_magazine/caps
 	name = "speed loader"
 	desc = "A cheap plastic speed loader for some kind of revolver."
