@@ -34,3 +34,6 @@
 
 /mob/living/simple_animal/hostile/viscerator/hive
 	faction = "hivebot"
+
+/mob/living/simple_animal/hostile/viscerator/mercenary
+	faction = "mercenary" // TODO: check target antag status(?)

@@ -16,7 +16,7 @@
 		/mob/living/bot,
 		/mob/living/simple_animal/passive/mouse,
 		/mob/living/silicon/robot/drone
-		)
+	)
 	var/airtight = FALSE
 	var/can_pass_lying = TRUE
 

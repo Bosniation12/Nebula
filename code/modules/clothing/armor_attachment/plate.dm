@@ -55,3 +55,9 @@
 		/decl/material/solid/gemstone/diamond = MATTER_AMOUNT_TRACE
 	)
 	origin_tech = @'{"materials":3,"engineering":2,"combat":2}'
+
+/obj/item/clothing/armor_attachment/plate/laserproof
+
+/obj/item/clothing/armor_attachment/plate/riot
+
+/obj/item/clothing/armor_attachment/plate/bulletproof

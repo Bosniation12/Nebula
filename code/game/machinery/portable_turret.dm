@@ -19,6 +19,8 @@
 	power_channel = EQUIP	//drains power from the EQUIPMENT channel
 	max_health = 80
 
+	var/incoming_damage_multiplier = 1
+
 	var/raised = 0			//if the turret cover is "open" and the turret is raised
 	var/raising= 0			//if the turret is currently opening or closing its cover
 	var/auto_repair = 0		//if 1 the turret slowly repairs itself.
@@ -57,22 +59,6 @@
 	var/last_target			//last target fired at, prevents turrets from erratically firing at all valid targets in range
 
 	initial_access = list(list(access_security, access_bridge))
-
-/obj/machinery/porta_turret/crescent
-	enabled = 0
-	ailock = 1
-	check_synth	 = 0
-	check_access = 1
-	check_arrest = 1
-	check_records = 1
-	check_weapons = 1
-	check_anomalies = 1
-	initial_access = list(access_cent_specops)
-
-/obj/machinery/porta_turret/stationary
-	ailock = 1
-	lethal = 1
-	installation = /obj/item/gun/energy/laser
 
 /obj/machinery/porta_turret/Initialize()
 	. = ..()
@@ -289,7 +275,7 @@ var/global/list/turret_icons
 
 	else
 		//if the turret was attacked with the intention of harming it:
-		var/force = used_item.expend_attack_force(user) * 0.5
+		var/force = used_item.expend_attack_force(user) * 0.5 * incoming_damage_multiplier
 		user.setClickCooldown(DEFAULT_ATTACK_COOLDOWN)
 		take_damage(force, used_item.atom_damage_type)
 		if(force > 1) //if the force of impact dealt at least 1 damage, the turret gets pissed off
@@ -327,7 +313,7 @@ var/global/list/turret_icons
 		die()	//the death process :(
 
 /obj/machinery/porta_turret/bullet_act(obj/item/projectile/Proj)
-	var/damage = Proj.get_structure_damage()
+	var/damage = Proj.get_structure_damage() * incoming_damage_multiplier
 
 	if(!damage)
 		return
@@ -600,9 +586,31 @@ var/global/list/turret_icons
 /atom/movable/porta_turret_cover
 	icon = 'icons/obj/turrets.dmi'
 
-
-
-
 #undef TURRET_PRIORITY_TARGET
 #undef TURRET_SECONDARY_TARGET
 #undef TURRET_NOT_TARGET
+
+
+/obj/machinery/porta_turret/crescent
+	enabled = 0
+	ailock = 1
+	check_synth	 = 0
+	check_access = 1
+	check_arrest = 1
+	check_records = 1
+	check_weapons = 1
+	check_anomalies = 1
+	initial_access = list(access_cent_specops)
+
+/obj/machinery/porta_turret/stationary
+	ailock = 1
+	lethal = 1
+	installation = /obj/item/gun/energy/laser
+
+/obj/machinery/porta_turret/lasertag/red
+
+/obj/machinery/porta_turret/alien
+
+/obj/machinery/porta_turret/alien/destroyed
+
+/obj/machinery/porta_turret/poi

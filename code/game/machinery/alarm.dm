@@ -1123,3 +1123,15 @@ FIRE ALARM
 
 	if(. == TOPIC_REFRESH)
 		interact(user)
+
+/obj/machinery/alarm/outside/Initialize(mapload, dir)
+	..()
+	return INITIALIZE_HINT_LATELOAD
+
+// TODO: Automatically set to expected exterior conditions.
+/*
+/obj/machinery/alarm/outside/LateInitialize()
+	. = ..()
+	if(isatom(loc) && loc.z)
+		var/datum/level_data/level = SSmapping.levels_by_z[loc.z]
+*/

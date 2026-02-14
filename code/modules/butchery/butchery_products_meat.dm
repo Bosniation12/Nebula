@@ -85,3 +85,4 @@
 /obj/item/food/butchery/meat/bear/populate_reagents()
 	. = ..()
 	add_to_reagents(/decl/material/liquid/amphetamines, 5)
+
