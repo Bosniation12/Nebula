@@ -5,7 +5,7 @@
 	ask_verb = "hisses"
 	exclaim_verb = "roars"
 	colour = "soghun"
-	key = "o"
+	language_key = "sinta"
 	flags = LANG_FLAG_WHITELISTED
 	space_chance = 40
 	syllables = list(

@@ -38,7 +38,7 @@
 	speech_verb = "says"
 	whisper_verb = "whispers"
 	colour = ""
-	key = "1"
+	language_key = "common"
 	flags = LANG_FLAG_WHITELISTED
 	shorthand = "C"
 	partial_understanding = list()

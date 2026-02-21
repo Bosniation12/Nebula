@@ -1952,7 +1952,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/main)
 "aen" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Security South"
 	},
 /turf/floor/tiled/steel_grid,
@@ -2098,7 +2098,7 @@
 /turf/wall/prepainted,
 /area/exodus/security/meeting)
 "aeD" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/meeting)
 "aeE" = (
@@ -3776,7 +3776,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/brig/interrogation)
 "aip" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
@@ -3960,7 +3960,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/dark,
 /area/exodus/security/warden)
 "aiM" = (
@@ -4745,7 +4745,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/brig/processing)
 "aki" = (
@@ -7124,7 +7124,7 @@
 /turf/floor/lino,
 /area/exodus/security/detectives_office)
 "aoY" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/dark,
 /area/exodus/lawoffice)
 "aoZ" = (
@@ -7433,7 +7433,7 @@
 /turf/floor/laminate,
 /area/exodus/maintenance/dormitory)
 "apH" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/lobby)
 "apI" = (
@@ -7823,7 +7823,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 5
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/security/detectives_office)
 "aqr" = (
@@ -8609,7 +8609,7 @@
 /obj/structure/cable/green{
 	icon_state = "2-8"
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/crew_quarters/kitchen)
 "arW" = (
@@ -9066,7 +9066,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/brig/solitaryA)
 "asP" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/security/prison)
 "asQ" = (
@@ -9775,7 +9775,7 @@
 /turf/floor/tiled/freezer,
 /area/exodus/crew_quarters/sleep/cryo)
 "auG" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/freezer,
 /area/exodus/crew_quarters/sleep/cryo)
 "auH" = (
@@ -10328,7 +10328,7 @@
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/abstract/landmark/paperwork_finish_exodus,
 /turf/floor/tiled/steel_grid,
 /area/exodus/bridge)
@@ -11370,7 +11370,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/exodus/crew_quarters/fitness)
 "ayc" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/laminate/walnut,
 /area/exodus/crew_quarters/sleep/bedrooms)
 "ayd" = (
@@ -11767,7 +11767,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -11965,7 +11965,7 @@
 /obj/effect/floor_decal/corner/blue{
 	dir = 6
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/crew_quarters/fitness)
 "azg" = (
@@ -14130,7 +14130,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/ai_monitored/storage/eva)
 "aEn" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -15230,7 +15230,7 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/laminate/walnut,
 /area/exodus/crew_quarters/bar/cabin)
 "aGp" = (
@@ -18207,7 +18207,7 @@
 	dir = 8;
 	pixel_x = 24
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/lino,
 /area/exodus/chapel/office)
 "aMP" = (
@@ -19191,7 +19191,7 @@
 /turf/floor/tiled/dark,
 /area/exodus/chapel/main)
 "aOK" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/floor_decal/corner/lime{
@@ -19760,7 +19760,7 @@
 /area/exodus/hydroponics)
 "aPT" = (
 /obj/structure/disposalpipe/segment,
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/effect/floor_decal/corner/lime{
 	dir = 6
 	},
@@ -21800,7 +21800,7 @@
 /turf/floor/laminate/walnut,
 /area/exodus/crew_quarters/bar)
 "aUH" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -23215,7 +23215,7 @@
 /turf/floor/tiled/dark,
 /area/exodus/chapel/main)
 "aXX" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
@@ -25456,7 +25456,7 @@
 /obj/effect/floor_decal/corner/lime{
 	dir = 1
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/hydroponics/garden)
 "bcK" = (
@@ -25709,7 +25709,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 4
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/hallway/secondary/exit)
 "bdi" = (
@@ -27313,7 +27313,7 @@
 /turf/floor/carpet,
 /area/exodus/crew_quarters/captain)
 "bgR" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/carpet,
 /area/exodus/bridge/meeting_room)
 "bgS" = (
@@ -29223,7 +29223,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/quartermaster/office)
 "bkC" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Supply Foyer"
 	},
 /turf/floor/tiled/steel_grid,
@@ -29751,7 +29751,7 @@
 /turf/floor/laminate/walnut,
 /area/exodus/crew_quarters/captain)
 "blJ" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -30896,7 +30896,7 @@
 /turf/floor/tiled/white,
 /area/exodus/medical/reception)
 "bnV" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/medical/reception)
 "bnW" = (
@@ -31093,7 +31093,7 @@
 /turf/floor/bluegrid,
 /area/exodus/turret_protected/ai)
 "box" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
@@ -32014,7 +32014,7 @@
 /turf/floor/tiled/dark,
 /area/exodus/medical/morgue)
 "bqn" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/dark,
 /area/exodus/medical/morgue)
 "bqo" = (
@@ -33156,7 +33156,7 @@
 /turf/floor/tiled/dark,
 /area/exodus/research/lab)
 "bsD" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/research/lab)
 "bsE" = (
@@ -33793,7 +33793,7 @@
 /turf/floor/tiled/white,
 /area/exodus/medical/exam_room)
 "btV" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden{
 	dir = 10
 	},
@@ -33893,7 +33893,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/research/robotics)
 "buh" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-8"
 	},
@@ -33907,7 +33907,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/research/chargebay)
 "buj" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -34458,7 +34458,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/crew_quarters/heads/hop)
 "bve" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/cyan{
 	icon_state = "1-2"
 	},
@@ -35768,7 +35768,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/quartermaster/storage)
 "bxU" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/quartermaster/storage)
 "bxV" = (
@@ -36104,7 +36104,7 @@
 /turf/floor/tiled/dark,
 /area/exodus/research/storage)
 "byH" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/carpet,
 /area/exodus/crew_quarters/heads/hop)
 "byI" = (
@@ -36164,7 +36164,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -36519,7 +36519,7 @@
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/quartermaster/office)
 "bzy" = (
@@ -36594,7 +36594,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 9
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/crew_quarters/heads/hor)
 "bzH" = (
@@ -36944,7 +36944,7 @@
 /turf/floor/tiled/techfloor/grid,
 /area/exodus/medical/medbay)
 "bAp" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Medbay Storage"
 	},
 /obj/structure/cable/green{
@@ -38881,7 +38881,7 @@
 /turf/floor/plating,
 /area/exodus/storage/tech)
 "bEc" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -40190,7 +40190,7 @@
 /obj/structure/noticeboard{
 	default_pixel_y = 28
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/effect/floor_decal/corner/paleblue{
 	dir = 5
 	},
@@ -40355,7 +40355,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
@@ -41661,7 +41661,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/hallway/primary/central_three)
 "bJt" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
@@ -42362,7 +42362,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/quartermaster/qm)
 "bKN" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/quartermaster/qm)
 "bKO" = (
@@ -42610,7 +42610,7 @@
 /turf/wall/prepainted,
 /area/exodus/medical/genetics/cloning)
 "bLp" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
@@ -43271,7 +43271,7 @@
 /turf/floor/tiled/white,
 /area/exodus/crew_quarters/heads/cmo)
 "bMD" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/floor/tiled/white,
 /area/exodus/crew_quarters/heads/cmo)
@@ -45431,7 +45431,7 @@
 /turf/floor/tiled/white,
 /area/exodus/medical/sleeper)
 "bQZ" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Emergency Recovery"
 	},
 /turf/floor/tiled/white,
@@ -45563,7 +45563,7 @@
 /obj/effect/floor_decal/corner/pink{
 	dir = 5
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/medical/patient_a)
 "bRj" = (
@@ -45614,7 +45614,7 @@
 /obj/effect/floor_decal/corner/pink{
 	dir = 5
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/medical/patient_b)
 "bRn" = (
@@ -45799,7 +45799,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/research/mixing)
 "bRF" = (
@@ -46208,7 +46208,7 @@
 /turf/floor/tiled/white,
 /area/exodus/crew_quarters/medbreak)
 "bSw" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/effect/floor_decal/corner/grey/diagonal,
 /obj/item/radio/intercom{
 	dir = 1;
@@ -47510,7 +47510,7 @@
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/effect/floor_decal/corner/purple{
 	dir = 5
 	},
@@ -47699,7 +47699,7 @@
 /turf/floor/laminate/walnut,
 /area/exodus/engineering/break_room)
 "bVF" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/research/xenobiology/xenoflora)
 "bVG" = (
@@ -47907,7 +47907,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 5
 	},
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Emergency Scanning"
 	},
 /turf/floor/tiled/steel_grid,
@@ -47983,7 +47983,7 @@
 /turf/floor/tiled/white,
 /area/exodus/medical/medbay4)
 "bWl" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -48799,7 +48799,7 @@
 /turf/floor/tiled/white,
 /area/exodus/medical/patient_wing)
 "bXS" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "4-8"
 	},
@@ -50639,7 +50639,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/engine_eva)
 "cbE" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -50704,7 +50704,7 @@
 /turf/floor/plating,
 /area/exodus/maintenance/research_starboard)
 "cbM" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply{
 	dir = 4
 	},
@@ -51548,7 +51548,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 10
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/medical/ward)
 "cdq" = (
@@ -51685,7 +51685,7 @@
 /obj/effect/floor_decal/corner/pink{
 	dir = 10
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/medical/patient_c)
 "cdC" = (
@@ -52203,7 +52203,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/break_room)
 "ceG" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/effect/floor_decal/corner/white/diagonal,
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/break_room)
@@ -54038,7 +54038,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/engine_eva)
 "civ" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/engine_eva)
 "ciw" = (
@@ -54132,7 +54132,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/foyer)
 "ciK" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/structure/cable/green{
 	icon_state = "1-2"
 	},
@@ -54854,7 +54854,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/medical/surgeryprep)
 "cko" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /turf/floor/tiled/steel_grid,
@@ -59510,7 +59510,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/workshop)
 "cvH" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/steel_grid,
 /area/exodus/engineering/workshop)
 "cvJ" = (
@@ -59547,7 +59547,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/medical/virology)
 "cvM" = (
@@ -60017,7 +60017,7 @@
 /turf/floor/reinforced,
 /area/exodus/research/xenobiology)
 "cxW" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/white,
 /area/exodus/research/xenobiology)
 "cxX" = (
@@ -60825,7 +60825,7 @@
 /turf/floor/tiled/white,
 /area/exodus/medical/virology)
 "cCW" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Virology Cafeteria"
 	},
 /turf/floor/tiled/white,
@@ -63196,7 +63196,7 @@
 /turf/floor/plating,
 /area/ship/exodus_pod_research)
 "elq" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Security North"
 	},
 /turf/floor/tiled/steel_grid,
@@ -63391,7 +63391,7 @@
 /turf/floor,
 /area/exodus/quartermaster/miningdock)
 "gpG" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/tiled/monotile,
 /area/exodus/teleporter)
 "gsd" = (
@@ -63577,7 +63577,7 @@
 /turf/floor/tiled/steel_grid,
 /area/ship/exodus_pod_mining)
 "igB" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /obj/abstract/landmark/latejoin/observer,
 /turf/floor/tiled/dark/monotile,
 /area/shuttle/arrival/station)
@@ -64107,7 +64107,7 @@
 /turf/space,
 /area/space)
 "qlX" = (
-/obj/machinery/hologram/holopad,
+/obj/machinery/holopad,
 /turf/floor/laminate/walnut,
 /area/exodus/library)
 "qmC" = (
@@ -64662,7 +64662,7 @@
 /turf/floor/tiled/steel_grid,
 /area/exodus/hallway/primary/port)
 "woj" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Library Rec Area"
 	},
 /turf/floor/laminate/walnut,
@@ -64784,7 +64784,7 @@
 /turf/floor/tiled/white,
 /area/exodus/research)
 "xTe" = (
-/obj/machinery/hologram/holopad{
+/obj/machinery/holopad{
 	holopad_id = "Sorting Office"
 	},
 /turf/floor/tiled/steel_grid,

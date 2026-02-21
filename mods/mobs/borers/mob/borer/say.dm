@@ -1,5 +1,6 @@
-/mob/living/simple_animal/borer/say(var/message)
+/mob/living/simple_animal/borer/say(datum/speech/phrases, verb = "says", whispering)
 
+	var/message = istype(phrases) ? phrases.unformatted_message : phrases
 	message = sanitize(message)
 	message = capitalize(message)
 
@@ -25,7 +26,7 @@
 
 	var/decl/language/L = parse_language(message)
 	if(L && L.flags & LANG_FLAG_HIVEMIND)
-		L.broadcast(src,trim(copytext(message,3)),src.truename)
+		L.broadcast(src, trim(copytext(message,3)), truename)
 		return
 
 	if(!host)

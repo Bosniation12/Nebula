@@ -5,7 +5,7 @@
 	ask_verb = "creaks"
 	exclaim_verb = "rustles"
 	colour = "soghun"
-	key = "q"
+	language_key = "chirp"
 	flags = LANG_FLAG_RESTRICTED
 	syllables = list("hs","zt","kr","st","sh")
 	shorthand = "RT"
